@@ -1,7 +1,9 @@
 import Layout from "@/components/layout";
 import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import { Shirt, Sparkles, Footprints } from "lucide-react";
+import { Shirt, Sparkles, Footprints, Image as ImageIcon } from "lucide-react";
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
 
 export default function DressCode() {
   const container = {
@@ -32,7 +34,7 @@ export default function DressCode() {
             variants={container}
             initial="hidden"
             animate="show"
-            className="grid gap-8 md:grid-cols-3"
+            className="grid gap-8 md:grid-cols-3 mb-12"
           >
             <motion.div variants={item}>
               <Card className="h-full border-none shadow-md bg-card/80 backdrop-blur">
@@ -77,7 +79,21 @@ export default function DressCode() {
             </motion.div>
           </motion.div>
 
-          <div className="mt-16 text-center">
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.5 }}
+            className="text-center"
+          >
+            <Link href="/inspiration">
+              <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white px-8 py-6 rounded-none font-serif text-lg gap-2 group transition-all duration-300">
+                <ImageIcon className="w-5 h-5 group-hover:rotate-12 transition-transform" />
+                View Inspiration Board
+              </Button>
+            </Link>
+          </motion.div>
+
+          <div className="mt-20 text-center">
             <p className="font-serif italic text-muted-foreground text-lg">
               "Dress like you're going to meet your worst enemy." — Coco Chanel
             </p>

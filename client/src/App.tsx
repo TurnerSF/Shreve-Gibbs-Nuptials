@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import Info from "@/pages/info";
 import RSVP from "@/pages/rsvp";
 import DressCode from "@/pages/dress-code";
+import InspirationBoard from "@/pages/inspiration";
 
 function Router() {
   return (
@@ -15,6 +16,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/info" component={Info} />
       <Route path="/dress-code" component={DressCode} />
+      <Route path="/inspiration" component={InspirationBoard} />
       <Route path="/rsvp" component={RSVP} />
       <Route component={NotFound} />
     </Switch>
