@@ -7,6 +7,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/info", label: "Information" },
+    { href: "/dress-code", label: "Dress Code" },
     { href: "/rsvp", label: "RSVP" },
   ];
 
