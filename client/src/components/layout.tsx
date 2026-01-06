@@ -8,6 +8,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     { href: "/", label: "Home" },
     { href: "/info", label: "Information" },
     { href: "/dress-code", label: "Dress Code" },
+    { href: "/registry", label: "Registry" },
     { href: "/rsvp", label: "RSVP" },
   ];
 
